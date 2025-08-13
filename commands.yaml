@@ -1,0 +1,99 @@
+# Commands.com Repository Configuration
+# Vintage Movie Poster Generator Command
+
+commands:
+  - name: vintage-movie-poster-generator
+    title: Vintage Movie Poster Generator
+    description: Generate stunning vintage movie posters with customizable titles, taglines, and classic film aesthetics
+    type: command
+    category: content-creation
+    commandName: /vintage-movie-poster-generator
+    aiPlatform: claude-code@2025.06
+    content: command.md
+    readme: README.md
+    license: MIT
+    mcpRequirements: []
+    inputParameters:
+      - name: title
+        label: Movie Title
+        description: The main title of your movie
+        type: text
+        required: true
+        defaultValue: ""
+      - name: tagline
+        label: Tagline
+        description: A catchy tagline or subtitle for the poster
+        type: text
+        required: false
+        defaultValue: ""
+      - name: genre
+        label: Genre
+        description: Film genre for appropriate styling
+        type: select
+        required: false
+        defaultValue: film-noir
+        options:
+          - film-noir
+          - sci-fi
+          - western
+          - horror
+          - romance
+          - adventure
+      - name: year
+        label: Era
+        description: Decade to emulate for authentic period styling
+        type: select
+        required: false
+        defaultValue: 1940s
+        options:
+          - 1920s
+          - 1930s
+          - 1940s
+          - 1950s
+          - 1960s
+      - name: starring
+        label: Starring
+        description: Names of starring actors (comma-separated)
+        type: text
+        required: false
+        defaultValue: ""
+      - name: director
+        label: Director
+        description: Director's name for the credits
+        type: text
+        required: false
+        defaultValue: ""
+      - name: style
+        label: Visual Style
+        description: Artistic style for the poster design
+        type: select
+        required: false
+        defaultValue: illustrated
+        options:
+          - art-deco
+          - pulp
+          - minimalist
+          - illustrated
+      - name: color_scheme
+        label: Color Scheme
+        description: Color palette for the poster
+        type: select
+        required: false
+        defaultValue: technicolor
+        options:
+          - sepia
+          - technicolor
+          - monochrome
+          - vibrant
+
+repository:
+  license: MIT
+  description: Vintage movie poster generator for Commands.com
+
+metadata:
+  created: "2025-01-13"
+  updated: "2025-01-13"
+  total_commands: 1
+  supported_platforms:
+    - claude-code
+    - claude
